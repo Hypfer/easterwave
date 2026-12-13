@@ -179,6 +179,13 @@ const BAD_PATTERNS = [
             /please help me/i,
             /help me please/i
         ]
+    },
+    {
+        // Think: "Hey, thanks for the hard work. Really appreciate the project. Btw is the <unsupported robot> supported?"
+        reason: "Possibly flattery opener with transition into transactional request",
+        patterns: [
+            /hard work/i
+        ]
     }
 ];
 
