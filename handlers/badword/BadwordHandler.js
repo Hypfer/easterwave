@@ -170,6 +170,16 @@ const BAD_PATTERNS = [
             /\bcan i be sure\b/i,
         ]
     },
+    {
+        // A good, genuine question does not need an explicit request for a specific action.
+        // Genuine other humans seeing a genuine human in genuine need will default to helping
+        // => This is either redundant or an attempt at overriding the lack of genuine-ness in any of those attributes through just gluing on this label
+        reason: "Illegal instruction",
+        patterns: [
+            /please help me/i,
+            /help me please/i
+        ]
+    }
 ];
 
 function formatBadwordReply(reason) {
