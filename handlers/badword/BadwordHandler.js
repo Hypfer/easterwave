@@ -79,6 +79,7 @@ const BAD_PATTERNS = [
         patterns: [
             /is there (?:any |an)?other way/i,
             /is there (?:a|an|any) ?(?:other )?(?:easier way|trick|hack|workaround|shortcut|bypass)/i,
+            /know a workaround/i
         ]
     },
     {
