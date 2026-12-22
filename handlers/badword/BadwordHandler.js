@@ -100,7 +100,7 @@ const BAD_PATTERNS = [
             /(hello|hi|hey) (dear )?(valetudo )?(community|team|friends|people)/i,
             // disabled due to false positives: /anyone (has|have|here|tried|tries|ever|knows|know)/i,
             // no hello
-            /^(hello|hi|hey)\s*(community|everyone|team|all|friends|friend|people)?$/i,
+            /^(hello|hi|hey)\s*(community|everyone|everybody|team|all|friends|friend|people)?$/i,
         ]
     },
     {
