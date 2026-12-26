@@ -124,7 +124,11 @@ const BAD_PATTERNS = [
         reason: "Contradictory request metadata",
         patterns: [
             /(i am|i'm|i’m|im|i m) sorry to bother you/i,
-            /(breaking|break) any rules/i
+            /(breaking|break) any rules/i,
+            /apologies if/i,
+            /apologies in advance/i,
+            /sorry if this/i,
+            /this might not be the (best|right)/i
         ]
     },
     {
