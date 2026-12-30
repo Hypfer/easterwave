@@ -191,6 +191,13 @@ const BAD_PATTERNS = [
         patterns: [
             /hard work/i
         ]
+    },
+    {
+        reason: "Multiple [punctuation] marks are a sure sign of a diseased mind - Sir Terry Pratchett",
+        patterns: [
+            /!{3,}/,
+            /\?{3,}/,
+        ]
     }
 ];
 
