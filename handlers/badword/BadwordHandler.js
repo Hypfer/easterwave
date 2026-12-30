@@ -182,7 +182,9 @@ const BAD_PATTERNS = [
         reason: "Illegal instruction",
         patterns: [
             /please help me/i,
-            /help me please/i
+            /help me please/i,
+            /(can|could|will|would) (somebody|someone|anyone|anybody|you|u) (please )?help/i,
+            /is (anyone|anybody|someone|somebody) able to help/i
         ]
     },
     {
